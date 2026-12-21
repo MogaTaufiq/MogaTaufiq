@@ -119,12 +119,6 @@ I build **AI, IoT, and web systems end to end** — from edge cameras and sensor
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MogaTaufiq&show_icons=true&hide_border=false&bg_color=0B0E14&border_color=1E2534&title_color=60A5FA&icon_color=60A5FA&text_color=CBD5E1&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=MogaTaufiq&show_icons=true&hide_border=false&bg_color=FAFAF8&border_color=E4E4E7&title_color=1F4FD8&icon_color=1F4FD8&text_color=27272A&border_radius=12" />
-    <img height="165" alt="MogaTaufiq GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=MogaTaufiq&show_icons=true&hide_border=false&bg_color=0B0E14&border_color=1E2534&title_color=60A5FA&icon_color=60A5FA&text_color=CBD5E1&border_radius=12" />
-  </picture>
-  &nbsp;
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MogaTaufiq&layout=compact&hide_border=false&bg_color=0B0E14&border_color=1E2534&title_color=60A5FA&text_color=CBD5E1&border_radius=12" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MogaTaufiq&layout=compact&hide_border=false&bg_color=FAFAF8&border_color=E4E4E7&title_color=1F4FD8&text_color=27272A&border_radius=12" />
     <img height="165" alt="MogaTaufiq Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MogaTaufiq&layout=compact&hide_border=false&bg_color=0B0E14&border_color=1E2534&title_color=60A5FA&text_color=CBD5E1&border_radius=12" />
